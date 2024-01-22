@@ -9,7 +9,7 @@ ssm_profile defaults to `db_name`. To override it you need to put it into config
 
   "ssm_role": {
     "dba": "dba", //optional, cause the same as default
-    "dbc": "dbc-infra"
+    "dbc": "db-infra"
   }
 }
 ```
